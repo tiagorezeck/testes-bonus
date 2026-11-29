@@ -1,0 +1,2087 @@
+{
+  "sessions": [
+    {
+      "sessionId": "ses_carlos_oejts_1_2",
+      "instrumentId": "inst:oejts12:v1",
+      "instrumentCode": "OEJTS 1.2",
+      "instrumentTitle": "Escalas Tipológicas Junguianas Abertas (OEJTS 1.2)",
+      "library": "self_knowledge",
+      "respondentName": "Carlos Algusto Silva",
+      "createdAt": "2026-11-27T14:00:00.000Z",
+      "answers": {
+        "oejts-1": 2,
+        "oejts-2": 2,
+        "oejts-3": 4,
+        "oejts-4": 4,
+        "oejts-5": 2,
+        "oejts-6": 4,
+        "oejts-7": 4,
+        "oejts-8": 4,
+        "oejts-9": 4,
+        "oejts-10": 5,
+        "oejts-11": 4,
+        "oejts-12": 4,
+        "oejts-13": 2,
+        "oejts-14": 2,
+        "oejts-15": 2,
+        "oejts-16": 4,
+        "oejts-17": 4,
+        "oejts-18": 2,
+        "oejts-19": 3,
+        "oejts-20": 4,
+        "oejts-21": 2,
+        "oejts-22": 4,
+        "oejts-23": 2,
+        "oejts-24": 2,
+        "oejts-25": 4,
+        "oejts-26": 2,
+        "oejts-27": 2,
+        "oejts-28": 2,
+        "oejts-29": 2,
+        "oejts-30": 2,
+        "oejts-31": 4,
+        "oejts-32": 4
+      },
+      "overallLabel": "Perfil Tipológico INTJ",
+      "oejtsType": "INTJ",
+      "oejtsConsistencyNote": "Padrão de respostas variado e consistente para leitura das preferências.",
+      "dimensions": [
+        {
+          "dimensionId": "ei",
+          "name": "Introversão (I) vs. Extroversão (E)",
+          "shortName": "I / E",
+          "rawScore": 17,
+          "score": 17,
+          "minScore": 8,
+          "maxScore": 40,
+          "percentage": 28,
+          "bandLabel": "Introversão (I) (72%) · Tendência clara",
+          "bandTone": "neutral",
+          "extra": {
+            "leftPole": "Introversão (I)",
+            "rightPole": "Extroversão (E)",
+            "leftPct": 72,
+            "rightPct": 28,
+            "clarity": "Clara"
+          }
+        },
+        {
+          "dimensionId": "sn",
+          "name": "Sensação (S) vs. Intuição (N)",
+          "shortName": "S / N",
+          "rawScore": 32,
+          "score": 32,
+          "minScore": 8,
+          "maxScore": 40,
+          "percentage": 75,
+          "bandLabel": "Intuição (N) (75%) · Tendência clara",
+          "bandTone": "neutral",
+          "extra": {
+            "leftPole": "Sensação (S)",
+            "rightPole": "Intuição (N)",
+            "leftPct": 25,
+            "rightPct": 75,
+            "clarity": "Clara"
+          }
+        },
+        {
+          "dimensionId": "tf",
+          "name": "Sentimento (F) vs. Pensamento (T)",
+          "shortName": "F / T",
+          "rawScore": 33,
+          "score": 33,
+          "minScore": 8,
+          "maxScore": 40,
+          "percentage": 78,
+          "bandLabel": "Pensamento (T) (78%) · Tendência clara",
+          "bandTone": "neutral",
+          "extra": {
+            "leftPole": "Sentimento (F)",
+            "rightPole": "Pensamento (T)",
+            "leftPct": 22,
+            "rightPct": 78,
+            "clarity": "Clara"
+          }
+        },
+        {
+          "dimensionId": "jp",
+          "name": "Julgamento (J) vs. Percepção (P)",
+          "shortName": "J / P",
+          "rawScore": 16,
+          "score": 16,
+          "minScore": 8,
+          "maxScore": 40,
+          "percentage": 25,
+          "bandLabel": "Julgamento (J) (75%) · Tendência clara",
+          "bandTone": "neutral",
+          "extra": {
+            "leftPole": "Julgamento (J)",
+            "rightPole": "Percepção (P)",
+            "leftPct": 75,
+            "rightPct": 25,
+            "clarity": "Clara"
+          }
+        }
+      ],
+      "report": {
+        "headlineResult": "Perfil INTJ",
+        "primaryMetricLabel": "Clareza das Dimensões",
+        "primaryMetricValue": "4 de 4 eixos com tendência clara",
+        "whatItMeans": "Seu resultado indica tendência ao padrão INTJ, que descreve suas preferências mais confortáveis no dia a dia — e não uma caixa rígida de personalidade. Suas preferências apareceram bem definidas nos quatro eixos avaliados, mostrando um estilo recorrente de energia, foco, decisão e organização.",
+        "mainCharacteristics": [
+          "Energia voltada para dentro (72% Introversão): você tende a processar melhor ideias com calma e precisa de momentos individuais para recarregar.",
+          "Atenção voltada para padrões e futuro (75% Intuição): você costuma buscar significados, conexões amplas e novas possibilidades.",
+          "Decisão guiada por análise lógica (78% Pensamento): diante de escolhas difíceis, tende a priorizar coerência, critérios objetivos e imparcialidade.",
+          "Rotina estruturada e previsível (75% Julgamento): sente mais conforto quando prazos, listas e etapas estão definidos com antecedência."
+        ],
+        "strengths": [
+          "Capacidade de escuta profunda, concentração sustentada e reflexão antes de agir.",
+          "Visão de conjunto para conectar temas distantes e imaginar soluções originais.",
+          "Clareza para avaliar problemas sem se perder em pressões emocionais momentâneas.",
+          "Disciplina de fechamento para cumprir combinados e manter prazos sob controle."
+        ],
+        "attentionPoints": [
+          "Cuidado para não reter boas ideias por tempo demais antes de compartilhá-las com o grupo.",
+          "Atenção a detalhes operacionais e prazos concretos que sustentam grandes visões.",
+          "Ao dar feedbacks diretos, considere como a outra pessoa receberá a mensagem.",
+          "Pratique tolerar ajustes de rota quando surgirem informações novas relevantes."
+        ],
+        "practicalAppearances": [
+          {
+            "domain": "Trabalho",
+            "text": "Prefere projetos onde possa enxergar propósito e desenho estratégico, atuando com planejamento sequencial e previsibilidade."
+          },
+          {
+            "domain": "Tomada de decisões",
+            "text": "Combina leitura de possibilidades futuras com critérios lógicos e custo-benefício."
+          },
+          {
+            "domain": "Relacionamentos",
+            "text": "Valoriza conversas mais profundas em grupos menores, buscando equilíbrio com pessoas de estilo mais espontâneo."
+          },
+          {
+            "domain": "Aprendizagem",
+            "text": "Aprende melhor entendendo primeiro o conceito geral antes dos exercícios."
+          }
+        ],
+        "howToDevelop": [
+          "Em reuniões importantes, anote previamente 2 pontos que deseja posicionar logo nos primeiros minutos.",
+          "Antes de encerrar uma análise técnica, pergunte explicitamente como os envolvidos se sentem com a mudança.",
+          "Separe um bloco semanal livre de compromissos fixos para lidar com imprevistos sem estresse."
+        ],
+        "finalSummary": "Seu perfil INTJ sintetiza suas preferências atuais entre Introversão (I)/Extroversão (E), Sensação (S)/Intuição (N), Sentimento (F)/Pensamento (T) e Julgamento (J)/Percepção (P). Padrão de respostas variado e consistente para leitura das preferências. Use essas tendências como mapa de autoconhecimento prático, nunca como limite para o que você pode aprender.",
+        "sentinelAlerts": [],
+        "methodologyFooter": "Open Extended Jungian Type Scales (Version 1.2) · Versão: OEJTS 1.2 (32 itens bipolares · estrutura @openjung/core) | Fonte: Eric Jorgenson (OpenPsychometrics.org) | Direitos: Dupla licença: código MIT; questionário sob CC BY-NC-SA 4.0 (uso livre em contextos não comerciais com atribuição e compartilhamento igual). | Crédito obrigatório: Baseado no OEJTS 1.2 (Eric Jorgenson / OpenPsychometrics.org), licença CC BY-NC-SA 4.0."
+      }
+    },
+    {
+      "sessionId": "ses_carlos_ipip_via_r",
+      "instrumentId": "inst:ipip_via_r:v1",
+      "instrumentCode": "IPIP-VIA-R",
+      "instrumentTitle": "24 Forças de Caráter — Escalas Curtas IPIP (IPIP-VIA-R)",
+      "library": "self_knowledge",
+      "respondentName": "Carlos Algusto Silva",
+      "createdAt": "2026-11-27T14:18:00.000Z",
+      "answers": {
+        "ipip-via-r-1": 2,
+        "ipip-via-r-2": 3,
+        "ipip-via-r-3": 3,
+        "ipip-via-r-4": 4,
+        "ipip-via-r-5": 3,
+        "ipip-via-r-6": 3,
+        "ipip-via-r-7": 4,
+        "ipip-via-r-8": 3,
+        "ipip-via-r-9": 4,
+        "ipip-via-r-10": 3,
+        "ipip-via-r-11": 2,
+        "ipip-via-r-12": 2,
+        "ipip-via-r-13": 4,
+        "ipip-via-r-14": 5,
+        "ipip-via-r-15": 1,
+        "ipip-via-r-16": 2,
+        "ipip-via-r-17": 4,
+        "ipip-via-r-18": 4,
+        "ipip-via-r-19": 3,
+        "ipip-via-r-20": 2,
+        "ipip-via-r-21": 2,
+        "ipip-via-r-22": 2,
+        "ipip-via-r-23": 4,
+        "ipip-via-r-24": 4,
+        "ipip-via-r-25": 2,
+        "ipip-via-r-26": 3,
+        "ipip-via-r-27": 3,
+        "ipip-via-r-28": 4,
+        "ipip-via-r-29": 3,
+        "ipip-via-r-30": 3,
+        "ipip-via-r-31": 4,
+        "ipip-via-r-32": 3,
+        "ipip-via-r-33": 3,
+        "ipip-via-r-34": 2,
+        "ipip-via-r-35": 3,
+        "ipip-via-r-36": 3,
+        "ipip-via-r-37": 4,
+        "ipip-via-r-38": 5,
+        "ipip-via-r-39": 1,
+        "ipip-via-r-40": 2,
+        "ipip-via-r-41": 4,
+        "ipip-via-r-42": 4,
+        "ipip-via-r-43": 3,
+        "ipip-via-r-44": 2,
+        "ipip-via-r-45": 5,
+        "ipip-via-r-46": 4,
+        "ipip-via-r-47": 1,
+        "ipip-via-r-48": 1,
+        "ipip-via-r-49": 2,
+        "ipip-via-r-50": 3,
+        "ipip-via-r-51": 3,
+        "ipip-via-r-52": 4,
+        "ipip-via-r-53": 4,
+        "ipip-via-r-54": 4,
+        "ipip-via-r-55": 3,
+        "ipip-via-r-56": 2,
+        "ipip-via-r-57": 4,
+        "ipip-via-r-58": 3,
+        "ipip-via-r-59": 2,
+        "ipip-via-r-60": 2,
+        "ipip-via-r-61": 2,
+        "ipip-via-r-62": 3,
+        "ipip-via-r-63": 3,
+        "ipip-via-r-64": 4,
+        "ipip-via-r-65": 4,
+        "ipip-via-r-66": 4,
+        "ipip-via-r-67": 3,
+        "ipip-via-r-68": 2,
+        "ipip-via-r-69": 4,
+        "ipip-via-r-70": 3,
+        "ipip-via-r-71": 2,
+        "ipip-via-r-72": 2,
+        "ipip-via-r-73": 3,
+        "ipip-via-r-74": 4,
+        "ipip-via-r-75": 2,
+        "ipip-via-r-76": 3,
+        "ipip-via-r-77": 4,
+        "ipip-via-r-78": 4,
+        "ipip-via-r-79": 3,
+        "ipip-via-r-80": 2,
+        "ipip-via-r-81": 3,
+        "ipip-via-r-82": 2,
+        "ipip-via-r-83": 3,
+        "ipip-via-r-84": 3,
+        "ipip-via-r-85": 2,
+        "ipip-via-r-86": 2,
+        "ipip-via-r-87": 4,
+        "ipip-via-r-88": 4,
+        "ipip-via-r-89": 3,
+        "ipip-via-r-90": 3,
+        "ipip-via-r-91": 4,
+        "ipip-via-r-92": 3,
+        "ipip-via-r-93": 3,
+        "ipip-via-r-94": 2,
+        "ipip-via-r-95": 3,
+        "ipip-via-r-96": 3
+      },
+      "overallLabel": "5 Forças Predominantes: Pensamento Crítico, Curiosidade, Perseverança, Amor ao Aprendizado, Autorregulação",
+      "dimensions": [
+        {
+          "dimensionId": "judgment",
+          "name": "Julgamento Crítico e Mente Aberta",
+          "shortName": "Pensamento Crítico",
+          "rawScore": 19,
+          "score": 19,
+          "minScore": 4,
+          "maxScore": 20,
+          "percentage": 94,
+          "bandLabel": "1ª Força · Predominante",
+          "bandTone": "positive",
+          "extra": {
+            "rank": 1
+          }
+        },
+        {
+          "dimensionId": "curiosity",
+          "name": "Curiosidade e Interesse pelo Mundo",
+          "shortName": "Curiosidade",
+          "rawScore": 18,
+          "score": 18,
+          "minScore": 4,
+          "maxScore": 20,
+          "percentage": 88,
+          "bandLabel": "2ª Força · Predominante",
+          "bandTone": "positive",
+          "extra": {
+            "rank": 2
+          }
+        },
+        {
+          "dimensionId": "perseverance",
+          "name": "Perseverança e Persistência",
+          "shortName": "Perseverança",
+          "rawScore": 18,
+          "score": 18,
+          "minScore": 4,
+          "maxScore": 20,
+          "percentage": 88,
+          "bandLabel": "3ª Força · Predominante",
+          "bandTone": "positive",
+          "extra": {
+            "rank": 3
+          }
+        },
+        {
+          "dimensionId": "love-of-learning",
+          "name": "Amor ao Aprendizado",
+          "shortName": "Amor ao Aprendizado",
+          "rawScore": 15,
+          "score": 15,
+          "minScore": 4,
+          "maxScore": 20,
+          "percentage": 69,
+          "bandLabel": "4ª Força · Predominante",
+          "bandTone": "positive",
+          "extra": {
+            "rank": 4
+          }
+        },
+        {
+          "dimensionId": "self-regulation",
+          "name": "Autorregulação e Autocontrole",
+          "shortName": "Autorregulação",
+          "rawScore": 15,
+          "score": 15,
+          "minScore": 4,
+          "maxScore": 20,
+          "percentage": 69,
+          "bandLabel": "5ª Força · Predominante",
+          "bandTone": "positive",
+          "extra": {
+            "rank": 5
+          }
+        },
+        {
+          "dimensionId": "creativity",
+          "name": "Criatividade e Originalidade",
+          "shortName": "Criatividade",
+          "rawScore": 15,
+          "score": 15,
+          "minScore": 4,
+          "maxScore": 20,
+          "percentage": 69,
+          "bandLabel": "6ª Força · Intermediária",
+          "bandTone": "neutral",
+          "extra": {
+            "rank": 6
+          }
+        },
+        {
+          "dimensionId": "integrity",
+          "name": "Integridade e Autenticidade",
+          "shortName": "Integridade",
+          "rawScore": 15,
+          "score": 15,
+          "minScore": 4,
+          "maxScore": 20,
+          "percentage": 69,
+          "bandLabel": "7ª Força · Intermediária",
+          "bandTone": "neutral",
+          "extra": {
+            "rank": 7
+          }
+        },
+        {
+          "dimensionId": "leadership",
+          "name": "Liderança",
+          "shortName": "Liderança",
+          "rawScore": 15,
+          "score": 15,
+          "minScore": 4,
+          "maxScore": 20,
+          "percentage": 69,
+          "bandLabel": "8ª Força · Intermediária",
+          "bandTone": "neutral",
+          "extra": {
+            "rank": 8
+          }
+        },
+        {
+          "dimensionId": "perspective",
+          "name": "Perspectiva e Sabedoria",
+          "shortName": "Perspectiva",
+          "rawScore": 15,
+          "score": 15,
+          "minScore": 4,
+          "maxScore": 20,
+          "percentage": 69,
+          "bandLabel": "9ª Força · Intermediária",
+          "bandTone": "neutral",
+          "extra": {
+            "rank": 9
+          }
+        },
+        {
+          "dimensionId": "equity-fairness",
+          "name": "Senso de Justiça e Equidade",
+          "shortName": "Justiça",
+          "rawScore": 15,
+          "score": 15,
+          "minScore": 4,
+          "maxScore": 20,
+          "percentage": 69,
+          "bandLabel": "10ª Força · Intermediária",
+          "bandTone": "neutral",
+          "extra": {
+            "rank": 10
+          }
+        },
+        {
+          "dimensionId": "citizenship-teamwork",
+          "name": "Trabalho em Equipe e Cidadania",
+          "shortName": "Trabalho em Equipe",
+          "rawScore": 15,
+          "score": 15,
+          "minScore": 4,
+          "maxScore": 20,
+          "percentage": 69,
+          "bandLabel": "11ª Força · Intermediária",
+          "bandTone": "neutral",
+          "extra": {
+            "rank": 11
+          }
+        },
+        {
+          "dimensionId": "prudence",
+          "name": "Prudência e Cautela",
+          "shortName": "Prudência",
+          "rawScore": 14,
+          "score": 14,
+          "minScore": 4,
+          "maxScore": 20,
+          "percentage": 63,
+          "bandLabel": "12ª Força · Intermediária",
+          "bandTone": "neutral",
+          "extra": {
+            "rank": 12
+          }
+        },
+        {
+          "dimensionId": "valor",
+          "name": "Bravura e Coragem",
+          "shortName": "Coragem",
+          "rawScore": 11,
+          "score": 11,
+          "minScore": 4,
+          "maxScore": 20,
+          "percentage": 44,
+          "bandLabel": "13ª Força · Intermediária",
+          "bandTone": "neutral",
+          "extra": {
+            "rank": 13
+          }
+        },
+        {
+          "dimensionId": "capacity-for-love",
+          "name": "Capacidade de Amar e Ser Amado",
+          "shortName": "Amor e Vínculo",
+          "rawScore": 11,
+          "score": 11,
+          "minScore": 4,
+          "maxScore": 20,
+          "percentage": 44,
+          "bandLabel": "14ª Força · Intermediária",
+          "bandTone": "neutral",
+          "extra": {
+            "rank": 14
+          }
+        },
+        {
+          "dimensionId": "hope-optimism",
+          "name": "Esperança e Otimismo",
+          "shortName": "Esperança",
+          "rawScore": 11,
+          "score": 11,
+          "minScore": 4,
+          "maxScore": 20,
+          "percentage": 44,
+          "bandLabel": "15ª Força · Intermediária",
+          "bandTone": "neutral",
+          "extra": {
+            "rank": 15
+          }
+        },
+        {
+          "dimensionId": "humor-playfulness",
+          "name": "Humor e Leveza",
+          "shortName": "Humor",
+          "rawScore": 11,
+          "score": 11,
+          "minScore": 4,
+          "maxScore": 20,
+          "percentage": 44,
+          "bandLabel": "16ª Força · Intermediária",
+          "bandTone": "neutral",
+          "extra": {
+            "rank": 16
+          }
+        },
+        {
+          "dimensionId": "social-intelligence",
+          "name": "Inteligência Social e Emocional",
+          "shortName": "Inteligência Social",
+          "rawScore": 11,
+          "score": 11,
+          "minScore": 4,
+          "maxScore": 20,
+          "percentage": 44,
+          "bandLabel": "17ª Força · Intermediária",
+          "bandTone": "neutral",
+          "extra": {
+            "rank": 17
+          }
+        },
+        {
+          "dimensionId": "zest",
+          "name": "Vitalidade e Entusiasmo",
+          "shortName": "Vitalidade",
+          "rawScore": 11,
+          "score": 11,
+          "minScore": 4,
+          "maxScore": 20,
+          "percentage": 44,
+          "bandLabel": "18ª Força · Intermediária",
+          "bandTone": "neutral",
+          "extra": {
+            "rank": 18
+          }
+        },
+        {
+          "dimensionId": "appreciation-of-beauty",
+          "name": "Apreciação da Beleza e Excelência",
+          "shortName": "Apreciação da Beleza",
+          "rawScore": 10,
+          "score": 10,
+          "minScore": 4,
+          "maxScore": 20,
+          "percentage": 38,
+          "bandLabel": "19ª Força · Intermediária",
+          "bandTone": "neutral",
+          "extra": {
+            "rank": 19
+          }
+        },
+        {
+          "dimensionId": "kindness",
+          "name": "Bondade e Generosidade",
+          "shortName": "Bondade",
+          "rawScore": 10,
+          "score": 10,
+          "minScore": 4,
+          "maxScore": 20,
+          "percentage": 38,
+          "bandLabel": "20ª Força · Menos evidente",
+          "bandTone": "neutral",
+          "extra": {
+            "rank": 20
+          }
+        },
+        {
+          "dimensionId": "gratitude",
+          "name": "Gratidão",
+          "shortName": "Gratidão",
+          "rawScore": 10,
+          "score": 10,
+          "minScore": 4,
+          "maxScore": 20,
+          "percentage": 38,
+          "bandLabel": "21ª Força · Menos evidente",
+          "bandTone": "neutral",
+          "extra": {
+            "rank": 21
+          }
+        },
+        {
+          "dimensionId": "modesty-humility",
+          "name": "Humildade e Modéstia",
+          "shortName": "Humildade",
+          "rawScore": 10,
+          "score": 10,
+          "minScore": 4,
+          "maxScore": 20,
+          "percentage": 38,
+          "bandLabel": "22ª Força · Menos evidente",
+          "bandTone": "neutral",
+          "extra": {
+            "rank": 22
+          }
+        },
+        {
+          "dimensionId": "spirituality",
+          "name": "Espiritualidade e Propósito",
+          "shortName": "Espiritualidade",
+          "rawScore": 8,
+          "score": 8,
+          "minScore": 4,
+          "maxScore": 20,
+          "percentage": 25,
+          "bandLabel": "23ª Força · Menos evidente",
+          "bandTone": "neutral",
+          "extra": {
+            "rank": 23
+          }
+        },
+        {
+          "dimensionId": "forgiveness-mercy",
+          "name": "Perdão e Compaixão",
+          "shortName": "Perdão",
+          "rawScore": 8,
+          "score": 8,
+          "minScore": 4,
+          "maxScore": 20,
+          "percentage": 25,
+          "bandLabel": "24ª Força · Menos evidente",
+          "bandTone": "neutral",
+          "extra": {
+            "rank": 24
+          }
+        }
+      ],
+      "report": {
+        "headlineResult": "Top 5: Pensamento Crítico · Curiosidade · Perseverança · Amor ao Aprendizado · Autorregulação",
+        "primaryMetricLabel": "Força nº 1",
+        "primaryMetricValue": "Pensamento Crítico (19/20)",
+        "whatItMeans": "O inventário mapeou suas 24 forças de caráter em ordem de predominância. Suas cinco forças no topo (Pensamento Crítico, Curiosidade, Perseverança, Amor ao Aprendizado, Autorregulação) representam os recursos que aparecem com mais naturalidade no seu comportamento e costumam gerar maior sensação de autenticidade quando colocados em prática. As forças no final do ranking não significam defeitos — apenas recursos menos acionados hoje.",
+        "mainCharacteristics": [
+          "1º · Pensamento Crítico (19/20): Hábito de pesar prós e contras, revisar evidências e evitar conclusões apressadas.",
+          "2º · Curiosidade (18/20): Interesse ativo por novidades, perguntas abertas e exploração de temas variados.",
+          "3º · Perseverança (18/20): Consistência na execução e disposição para concluir o que começou.",
+          "4º · Amor ao Aprendizado (15/20): Satisfação em aprofundar conhecimentos e dominar novas competências.",
+          "5º · Autorregulação (15/20): Disciplina para alinhar impulsos imediatos a objetivos de longo prazo."
+        ],
+        "strengths": [
+          "Pensamento Crítico: Tomada de decisão sólida e menor vulnerabilidade a impulsos ou modismos.",
+          "Curiosidade: Abertura para aprender rápido e enxergar oportunidades em cenários novos.",
+          "Perseverança: Alta confiabilidade em metas de médio e longo prazo.",
+          "Amor ao Aprendizado: Atualização contínua e autonomia intelectual.",
+          "Autorregulação: Constância em hábitos saudáveis, foco e gestão emocional."
+        ],
+        "attentionPoints": [
+          "Uso excessivo de Pensamento Crítico: Pode demorar para decidir quando busca certeza absoluta.",
+          "Uso excessivo de Curiosidade: Risco de dispersar atenção entre muitos interesses simultâneos sem concluir ciclos.",
+          "Espiritualidade (8/20 · 23º lugar): aparece com menor frequência hoje e pode exigir esforço intencional quando a situação pedir.",
+          "Perdão (8/20 · 24º lugar): aparece com menor frequência hoje e pode exigir esforço intencional quando a situação pedir."
+        ],
+        "practicalAppearances": [
+          {
+            "domain": "Vida pessoal",
+            "text": "Pensamento Crítico e Curiosidade tendem a guiar suas escolhas de lazer e bem-estar: Ajuda outras pessoas a enxergarem lacunas lógicas em planos."
+          },
+          {
+            "domain": "Trabalho",
+            "text": "No ambiente profissional, você entrega seu melhor valor quando consegue combinar Pensamento Crítico com Perseverança."
+          },
+          {
+            "domain": "Forma de lidar com desafios",
+            "text": "Em momentos de pressão, você tende a recorrer primeiro a Pensamento Crítico e Curiosidade; apoiar-se também em Perdão pode ampliar suas opções de resposta."
+          }
+        ],
+        "howToDevelop": [
+          "Potencializar Pensamento Crítico: Defina um limite de tempo para análise antes de partir para o teste prático.",
+          "Potencializar Curiosidade: Combine sua curiosidade com um critério simples de priorização para fechar projetos.",
+          "Ativar uma força menos evidente (Perdão): escolha uma pequena situação desta semana para exercitá-la em apoio às suas forças principais, sem tentar mudar quem você é de uma vez."
+        ],
+        "finalSummary": "Suas forças predominantes (Pensamento Crítico, Curiosidade, Perseverança, Amor ao Aprendizado, Autorregulação) formam a base do seu estilo de atuação. Como cada força foi medida por 4 itens balanceados, leia a posição relativa do ranking como um guia prático para alinhar rotina, carreira e desenvolvimento contínuo.",
+        "sentinelAlerts": [],
+        "methodologyFooter": "IPIP-VIA-R Short Scales — 24 Character Strengths · Versão: IPIP-VIA-R (96 itens · 4 itens por força) | Fonte: Bluemke, Partsch, Saucier & Lechner (2021); taxonomia de Peterson & Seligman (2004) | Direitos: Domínio público irrestrito (IPIP — permitido uso pessoal, acadêmico e comercial sem necessidade de autorização; não deve ser rotulado como marca oficial \"VIA-IS\")."
+      }
+    },
+    {
+      "sessionId": "ses_carlos_bis_bas_ipip_",
+      "instrumentId": "inst:ipip_bis_bas:v1",
+      "instrumentCode": "BIS/BAS (IPIP)",
+      "instrumentTitle": "Sistemas de Inibição e Ativação Comportamental (IPIP BIS/BAS)",
+      "library": "self_knowledge",
+      "respondentName": "Carlos Algusto Silva",
+      "createdAt": "2026-11-27T14:36:00.000Z",
+      "answers": {
+        "bis-bas-1": 3,
+        "bis-bas-2": 4,
+        "bis-bas-3": 3,
+        "bis-bas-4": 4,
+        "bis-bas-5": 3,
+        "bis-bas-6": 4,
+        "bis-bas-7": 3,
+        "bis-bas-8": 4,
+        "bis-bas-9": 3,
+        "bis-bas-10": 2,
+        "bis-bas-11": 2,
+        "bis-bas-12": 3,
+        "bis-bas-13": 2,
+        "bis-bas-14": 3,
+        "bis-bas-15": 2,
+        "bis-bas-16": 3,
+        "bis-bas-17": 2,
+        "bis-bas-18": 3,
+        "bis-bas-19": 4,
+        "bis-bas-20": 3,
+        "bis-bas-21": 3,
+        "bis-bas-22": 4,
+        "bis-bas-23": 3,
+        "bis-bas-24": 4,
+        "bis-bas-25": 3,
+        "bis-bas-26": 4,
+        "bis-bas-27": 3,
+        "bis-bas-28": 2,
+        "bis-bas-29": 3,
+        "bis-bas-30": 2,
+        "bis-bas-31": 3,
+        "bis-bas-32": 4,
+        "bis-bas-33": 3,
+        "bis-bas-34": 4,
+        "bis-bas-35": 3,
+        "bis-bas-36": 2
+      },
+      "overallLabel": "BIS (Cautela): 63% · Maior ativação BAS: BAS · Impulso (63%)",
+      "dimensions": [
+        {
+          "dimensionId": "bis-anxiety",
+          "name": "BIS — Inibição Comportamental e Cautela",
+          "shortName": "BIS · Cautela",
+          "rawScore": 35,
+          "score": 35,
+          "minScore": 10,
+          "maxScore": 50,
+          "percentage": 63,
+          "bandTone": "neutral"
+        },
+        {
+          "dimensionId": "bas-drive",
+          "name": "BAS — Impulso e Persistência (Drive)",
+          "shortName": "BAS · Impulso",
+          "rawScore": 35,
+          "score": 35,
+          "minScore": 10,
+          "maxScore": 50,
+          "percentage": 63,
+          "bandTone": "neutral"
+        },
+        {
+          "dimensionId": "bas-fun-seeking",
+          "name": "BAS — Busca por Novidade e Diversão",
+          "shortName": "BAS · Novidade",
+          "rawScore": 25,
+          "score": 25,
+          "minScore": 10,
+          "maxScore": 50,
+          "percentage": 38,
+          "bandTone": "neutral"
+        },
+        {
+          "dimensionId": "bas-reward-responsiveness",
+          "name": "BAS — Sensibilidade à Recompensa",
+          "shortName": "BAS · Recompensa",
+          "rawScore": 21,
+          "score": 21,
+          "minScore": 6,
+          "maxScore": 30,
+          "percentage": 63,
+          "bandTone": "neutral"
+        }
+      ],
+      "report": {
+        "headlineResult": "Ambição Cautelosa (Alta Atenção a Riscos + Alto Impulso)",
+        "primaryMetricLabel": "BIS vs. BAS Predominante",
+        "primaryMetricValue": "BIS 35/50 · Impulso 35/50",
+        "whatItMeans": "Você sente forte motivação para conquistar metas e assumir liderança (BAS Impulso elevado), ao mesmo tempo em que monitora erros e opiniões externas com bastante rigor (BIS elevado). Esse encontro gera comprometimento alto, mas pode aumentar a autocobrança. Em linguagem simples: o sistema BIS funciona como um \"radar de cautela\" antes de agir, enquanto o BAS funciona como o \"acelerador\" em direção a conquistas, novidades e recompensas.",
+        "mainCharacteristics": [
+          "Cautela / Inibição (BIS): 35/50 (63%) — atenção sensível a possíveis erros, críticas e consequências.",
+          "Impulso para Metas (BAS Drive): 35/50 (63%) — forte determinação para liderar e alcançar objetivos.",
+          "Busca por Novidade (BAS Fun-Seeking): 25/50 (38%) — preferência por ambientes previsíveis e menor busca por risco físico/social.",
+          "Sensibilidade à Recompensa (BAS Reward): 21/30 (63%) — alta resposta positiva ao celebrar vitórias e bons retornos. (nota técnica: esta subescala IPIP tem consistência estatística menor que as demais e deve ser lida com cautela)."
+        ],
+        "strengths": [
+          "Capacidade de antecipar problemas, revisar detalhes e evitar decisões imprudentes.",
+          "Energia firme para assumir responsabilidade e tirar planos do papel.",
+          "Consistência e estabilidade diante de rotinas que exigem constância."
+        ],
+        "attentionPoints": [
+          "Você pode hesitar mais diante de oportunidades novas ou remoer pequenas falhas depois que elas passam.",
+          "Evite recusar experiências novas saudáveis apenas por hábito de permanecer no conhecido.",
+          "A combinação de alto impulso com alta autocrítica pode gerar tensão constante mesmo após boas entregas."
+        ],
+        "practicalAppearances": [
+          {
+            "domain": "Tomada de decisões",
+            "text": "Costuma mapear o que pode dar errado antes de confirmar uma escolha."
+          },
+          {
+            "domain": "Trabalho",
+            "text": "Sente-se mais motivado(a) com metas desafiadoras, autonomia e espaço de liderança."
+          },
+          {
+            "domain": "Forma de lidar com desafios",
+            "text": "Tende a redobrar o preparo para evitar falhas, buscando reconhecimento e celebração ao concluir etapas."
+          }
+        ],
+        "howToDevelop": [
+          "Em decisões reversíveis, defina um limite de tempo para analisar riscos e teste um passo pequeno em vez de buscar garantia total.",
+          "Inclua momentos objetivos de encerramento de tarefas para celebrar conquistas antes de pular para a próxima meta."
+        ],
+        "finalSummary": "Seu perfil mostra BIS em 63% e ativação BAS variando entre 63% (Impulso), 38% (Novidade) e 63% (Recompensa). Lembramos que estas são as escalas públicas do IPIP para os construtos de inibição e ativação comportamental, funcionando como guia prático de motivação cotidiana.",
+        "sentinelAlerts": [],
+        "methodologyFooter": "IPIP Preliminary Scales Measuring BIS/BAS Constructs · Versão: IPIP BIS/BAS (36 itens · 4 subescalas) | Fonte: Lewis R. Goldberg et al. (IPIP, 2006), baseado nos construtos de Carver & White (1994) | Direitos: Domínio público irrestrito via IPIP (permitido uso comercial e não comercial)."
+      }
+    },
+    {
+      "sessionId": "ses_carlos_who_5",
+      "instrumentId": "inst:who5:v1",
+      "instrumentCode": "WHO-5",
+      "instrumentTitle": "Índice de Bem-Estar Subjetivo de Cinco Itens da OMS (WHO-5)",
+      "library": "self_knowledge",
+      "respondentName": "Carlos Algusto Silva",
+      "createdAt": "2026-11-27T14:54:00.000Z",
+      "answers": {
+        "who5-1": 3,
+        "who5-2": 3,
+        "who5-3": 3,
+        "who5-4": 3,
+        "who5-5": 4
+      },
+      "overallScore": 64,
+      "overallLabel": "Bem-estar preservado",
+      "dimensions": [
+        {
+          "dimensionId": "wellbeing",
+          "name": "Índice de Bem-Estar Subjetivo (WHO-5)",
+          "shortName": "Bem-Estar WHO-5",
+          "rawScore": 16,
+          "score": 64,
+          "minScore": 0,
+          "maxScore": 100,
+          "percentage": 64,
+          "bandLabel": "Bem-estar preservado",
+          "bandTone": "positive"
+        }
+      ],
+      "report": {
+        "headlineResult": "64/100 — Bem-Estar Preservado",
+        "primaryMetricLabel": "Índice WHO-5",
+        "primaryMetricValue": "64 / 100",
+        "whatItMeans": "Nas últimas duas semanas, você relatou níveis preservados de bom humor, calma, energia e interesse pelo seu dia a dia. Esse resultado reflete seu estado subjetivo recente (últimos 14 dias), que é diferente da sua autoestima global ou da avaliação ampla de toda a sua vida.",
+        "mainCharacteristics": [
+          "Escore transformado: 64 de 100 (soma bruta 16 de 25 multiplicada por 4).",
+          "Presença consistente de disposição física, tranquilidade e conexão com atividades interessantes.",
+          "Janela temporal estritamente recente (últimas 2 semanas), sensível a mudanças de rotina, sono e estresse."
+        ],
+        "strengths": [
+          "Boa reserva atual de energia e vitalidade cotidiana.",
+          "Capacidade preservada de sentir interesse e satisfação nas rotinas."
+        ],
+        "attentionPoints": [
+          "Mesmo com bem-estar positivo hoje, cuide para manter os hábitos de sono e descanso que sustentam esse resultado."
+        ],
+        "practicalAppearances": [
+          {
+            "domain": "Vida pessoal",
+            "text": "Tende a acordar com disposição razoável e encontrar atividades prazerosas fora das obrigações."
+          },
+          {
+            "domain": "Trabalho",
+            "text": "Maior estabilidade para lidar com prazos sem esgotamento imediato."
+          }
+        ],
+        "howToDevelop": [
+          "Identifique quais 2 hábitos das últimas duas semanas (sono, movimento, lazer, pausas) mais sustentaram seu bem-estar e proteja-os na agenda.",
+          "Integre este resultado ao mapa PERMA do Assessment COMET para observar se sentido, relações e realizações estão igualmente equilibrados."
+        ],
+        "finalSummary": "Seu WHO-5 atual é 64/100 (bem-estar preservado). Este indicador complementa o modelo PERMA avaliando especificamente como você se sentiu nas últimas duas semanas, sem substituir medidas de autoestima ou satisfação global com a vida.",
+        "sentinelAlerts": [],
+        "methodologyFooter": "World Health Organization Five Well-Being Index (WHO-5) · Versão: WHO-5 Versão Padrão (5 itens) | Fonte: WHO Regional Office for Europe / Per Bech (Psychiatric Research Unit) | Direitos: Acesso aberto pela Organização Mundial da Saúde (livre para uso sem taxa, mantendo finalidade não diagnóstica)."
+      }
+    },
+    {
+      "sessionId": "ses_carlos_phq_9",
+      "instrumentId": "inst:phq9:v1",
+      "instrumentCode": "PHQ-9",
+      "instrumentTitle": "Questionário de Saúde do Paciente — 9 Itens (PHQ-9)",
+      "library": "professional",
+      "respondentName": "Carlos Algusto Silva",
+      "professionalContext": {
+        "professionalName": "Dra. Helena Vasconcelos (Exemplo)",
+        "registryId": "CRP 06/98421"
+      },
+      "createdAt": "2026-11-27T15:12:00.000Z",
+      "answers": {
+        "phq9-1": 1,
+        "phq9-2": 1,
+        "phq9-3": 2,
+        "phq9-4": 2,
+        "phq9-5": 0,
+        "phq9-6": 0,
+        "phq9-7": 1,
+        "phq9-8": 0,
+        "phq9-9": 0
+      },
+      "overallScore": 7,
+      "overallLabel": "Leve (5–9)",
+      "dimensions": [
+        {
+          "dimensionId": "phq9-total",
+          "name": "Rastreamento de Sintomas Depressivos (PHQ-9)",
+          "shortName": "Escore PHQ-9",
+          "rawScore": 7,
+          "score": 7,
+          "minScore": 0,
+          "maxScore": 27,
+          "percentage": 26,
+          "bandLabel": "Leve (5–9)",
+          "bandTone": "neutral"
+        }
+      ],
+      "report": {
+        "headlineResult": "PHQ-9: 7/27",
+        "primaryMetricLabel": "Classificação de Rastreamento",
+        "primaryMetricValue": "Leve (5–9)",
+        "whatItMeans": "O PHQ-9 rastreia a frequência de nove sintomas depressivos nas últimas duas semanas. Pontuações a partir de 10 indicam necessidade de avaliação clínica detalhada. O resultado atual manteve-se abaixo dos limiares principais de risco desta escala.",
+        "mainCharacteristics": [
+          "Rastreamento de Sintomas Depressivos (PHQ-9): 7/27 — Leve (5–9)"
+        ],
+        "strengths": [
+          "Pontuação abaixo dos limiares de maior gravidade nesta janela temporal avaliada.",
+          "Permite estabelecer linha de base objetiva para futuras reavaliações."
+        ],
+        "attentionPoints": [
+          "Mesmo em pontuações baixas, queixas subjetivas relevantes relatadas em consulta devem sempre ser consideradas."
+        ],
+        "practicalAppearances": [
+          {
+            "domain": "Vida pessoal",
+            "text": "Menor interferência atual dos sintomas rastreados na rotina pessoal."
+          },
+          {
+            "domain": "Trabalho",
+            "text": "Impacto funcional reduzido associado ao construto rastreado no período."
+          }
+        ],
+        "howToDevelop": [
+          "Registrar escore no prontuário/histórico e reaplicar apenas se houver mudança clínica ou necessidade de seguimento.",
+          "Integrar os achados quantitativos com história clínica, exame do estado mental e contexto psicossocial."
+        ],
+        "finalSummary": "Resultado PHQ-9: 7/27 (Leve (5–9)). Trata-se de um indicador padronizado de triagem profissional e não de diagnóstico definitivo.",
+        "sentinelAlerts": [],
+        "professionalDisclaimer": "AVISO PROFISSIONAL OBRIGATÓRIO: Este instrumento é uma medida padronizada de rastreamento e acompanhamento quantitativo. Seu resultado NÃO constitui diagnóstico clínico, nosológico ou psiquiátrico e deve ser interpretado exclusivamente dentro de avaliação clínica integral por profissional habilitado.",
+        "referralNote": "Escores ≥ 10 justificam entrevista clínica diagnóstica estruturada; qualquer resposta positiva no item 9 demanda protocolo de segurança imediato.",
+        "methodologyFooter": "Patient Health Questionnaire-9 (PHQ-9) · Versão: PHQ-9 Padrão (9 itens · PT-BR Pfizer) | Fonte: Kurt Kroenke, Robert L. Spitzer & Janet B. W. Williams (2001) | Direitos: Domínio público / uso gratuito sem restrição pela Pfizer Inc."
+      }
+    },
+    {
+      "sessionId": "ses_carlos_phq_8",
+      "instrumentId": "inst:phq8:v1",
+      "instrumentCode": "PHQ-8",
+      "instrumentTitle": "Questionário de Saúde do Paciente — 8 Itens (PHQ-8)",
+      "library": "professional",
+      "respondentName": "Carlos Algusto Silva",
+      "professionalContext": {
+        "professionalName": "Dra. Helena Vasconcelos (Exemplo)",
+        "registryId": "CRP 06/98421"
+      },
+      "createdAt": "2026-11-27T15:30:00.000Z",
+      "answers": {
+        "phq8-1": 1,
+        "phq8-2": 1,
+        "phq8-3": 2,
+        "phq8-4": 2,
+        "phq8-5": 0,
+        "phq8-6": 0,
+        "phq8-7": 1,
+        "phq8-8": 0
+      },
+      "overallScore": 7,
+      "overallLabel": "Leve (5–9)",
+      "dimensions": [
+        {
+          "dimensionId": "phq8-total",
+          "name": "Rastreamento de Sintomas Depressivos (PHQ-8)",
+          "shortName": "Escore PHQ-8",
+          "rawScore": 7,
+          "score": 7,
+          "minScore": 0,
+          "maxScore": 24,
+          "percentage": 29,
+          "bandLabel": "Leve (5–9)",
+          "bandTone": "neutral"
+        }
+      ],
+      "report": {
+        "headlineResult": "PHQ-8: 7/24",
+        "primaryMetricLabel": "Classificação de Rastreamento",
+        "primaryMetricValue": "Leve (5–9)",
+        "whatItMeans": "O PHQ-8 avalia a gravidade dos sintomas depressivos nas últimas duas semanas com os mesmos cortes do PHQ-9, omitindo a questão sobre autolesão. O resultado atual manteve-se abaixo dos limiares principais de risco desta escala.",
+        "mainCharacteristics": [
+          "Rastreamento de Sintomas Depressivos (PHQ-8): 7/24 — Leve (5–9)"
+        ],
+        "strengths": [
+          "Pontuação abaixo dos limiares de maior gravidade nesta janela temporal avaliada.",
+          "Permite estabelecer linha de base objetiva para futuras reavaliações."
+        ],
+        "attentionPoints": [
+          "Mesmo em pontuações baixas, queixas subjetivas relevantes relatadas em consulta devem sempre ser consideradas."
+        ],
+        "practicalAppearances": [
+          {
+            "domain": "Vida pessoal",
+            "text": "Menor interferência atual dos sintomas rastreados na rotina pessoal."
+          },
+          {
+            "domain": "Trabalho",
+            "text": "Impacto funcional reduzido associado ao construto rastreado no período."
+          }
+        ],
+        "howToDevelop": [
+          "Registrar escore no prontuário/histórico e reaplicar apenas se houver mudança clínica ou necessidade de seguimento.",
+          "Integrar os achados quantitativos com história clínica, exame do estado mental e contexto psicossocial."
+        ],
+        "finalSummary": "Resultado PHQ-8: 7/24 (Leve (5–9)). Trata-se de um indicador padronizado de triagem profissional e não de diagnóstico definitivo.",
+        "sentinelAlerts": [],
+        "professionalDisclaimer": "AVISO PROFISSIONAL OBRIGATÓRIO: Este instrumento é uma medida padronizada de rastreamento e acompanhamento quantitativo. Seu resultado NÃO constitui diagnóstico clínico, nosológico ou psiquiátrico e deve ser interpretado exclusivamente dentro de avaliação clínica integral por profissional habilitado.",
+        "referralNote": "Pontuação ≥ 10 indica investigação clínica estruturada.",
+        "methodologyFooter": "Patient Health Questionnaire-8 (PHQ-8) · Versão: PHQ-8 (8 itens · PT-BR Pfizer) | Fonte: Kroenke, Strine, Spitzer, Williams, Berry & Mokdad (2009) | Direitos: Domínio público / gratuito pela Pfizer Inc."
+      }
+    },
+    {
+      "sessionId": "ses_carlos_phq_4",
+      "instrumentId": "inst:phq4:v1",
+      "instrumentCode": "PHQ-4",
+      "instrumentTitle": "Questionário de Saúde do Paciente Ultrabreve — 4 Itens (PHQ-4)",
+      "library": "professional",
+      "respondentName": "Carlos Algusto Silva",
+      "professionalContext": {
+        "professionalName": "Dra. Helena Vasconcelos (Exemplo)",
+        "registryId": "CRP 06/98421"
+      },
+      "createdAt": "2026-11-27T15:48:00.000Z",
+      "answers": {
+        "phq4-1": 2,
+        "phq4-2": 1,
+        "phq4-3": 1,
+        "phq4-4": 1
+      },
+      "overallScore": 5,
+      "overallLabel": "GAD-2: 3/6 · PHQ-2: 2/6 · Total: 5/12",
+      "dimensions": [
+        {
+          "dimensionId": "anxiety",
+          "name": "Subescala Ansiedade (GAD-2)",
+          "shortName": "GAD-2 (Ansiedade)",
+          "rawScore": 3,
+          "score": 3,
+          "minScore": 0,
+          "maxScore": 6,
+          "percentage": 50,
+          "bandLabel": "Triagem positiva (≥3 · aprofundar com GAD-7)",
+          "bandTone": "caution"
+        },
+        {
+          "dimensionId": "depression",
+          "name": "Subescala Depressão (PHQ-2)",
+          "shortName": "PHQ-2 (Depressão)",
+          "rawScore": 2,
+          "score": 2,
+          "minScore": 0,
+          "maxScore": 6,
+          "percentage": 33,
+          "bandLabel": "Abaixo do ponto de corte (<3)",
+          "bandTone": "positive"
+        },
+        {
+          "dimensionId": "total",
+          "name": "Soma Total PHQ-4",
+          "shortName": "Total PHQ-4",
+          "rawScore": 5,
+          "score": 5,
+          "minScore": 0,
+          "maxScore": 12,
+          "percentage": 42,
+          "bandTone": "neutral"
+        }
+      ],
+      "report": {
+        "headlineResult": "PHQ-4: GAD-2: 3/6 · PHQ-2: 2/6 · Total: 5/12",
+        "primaryMetricLabel": "Classificação de Rastreamento",
+        "primaryMetricValue": "GAD-2: 3/6 · PHQ-2: 2/6 · Total: 5/12",
+        "whatItMeans": "O PHQ-4 combina dois itens de ansiedade (GAD-2) e dois itens de humor deprimido (PHQ-2). Pontuação ≥ 3 em qualquer uma das subescalas orienta aplicação da versão completa. O resultado atual ficou em faixa de atenção ou elevação clínica, justificando aprofundamento profissional.",
+        "mainCharacteristics": [
+          "Subescala Ansiedade (GAD-2): 3/6 — Triagem positiva (≥3 · aprofundar com GAD-7)",
+          "Subescala Depressão (PHQ-2): 2/6 — Abaixo do ponto de corte (<3)",
+          "Soma Total PHQ-4: 5/12"
+        ],
+        "strengths": [
+          "A detecção estruturada por escala validada permite direcionar acolhimento e investigação antes do agravamento do quadro."
+        ],
+        "attentionPoints": [
+          "Resultado na faixa \"GAD-2: 3/6 · PHQ-2: 2/6 · Total: 5/12\" demanda entrevista clínica para investigar duração, impacto funcional e diagnósticos diferenciais."
+        ],
+        "practicalAppearances": [
+          {
+            "domain": "Vida pessoal",
+            "text": "Sintomas na faixa observada costumam repercutir em sono, energia diária, concentração ou regulação emocional."
+          },
+          {
+            "domain": "Trabalho",
+            "text": "Pode haver impacto perceptível em ritmo de entregas, atenção sustentada ou tolerância à pressão cotidiana."
+          }
+        ],
+        "howToDevelop": [
+          "GAD-2 ≥ 3 -> aplicar GAD-7; PHQ-2 ≥ 3 -> aplicar PHQ-9 e entrevista clínica.",
+          "Integrar os achados quantitativos com história clínica, exame do estado mental e contexto psicossocial."
+        ],
+        "finalSummary": "Resultado PHQ-4: GAD-2: 3/6 · PHQ-2: 2/6 · Total: 5/12 (GAD-2: 3/6 · PHQ-2: 2/6 · Total: 5/12). Trata-se de um indicador padronizado de triagem profissional e não de diagnóstico definitivo.",
+        "sentinelAlerts": [],
+        "professionalDisclaimer": "AVISO PROFISSIONAL OBRIGATÓRIO: Este instrumento é uma medida padronizada de rastreamento e acompanhamento quantitativo. Seu resultado NÃO constitui diagnóstico clínico, nosológico ou psiquiátrico e deve ser interpretado exclusivamente dentro de avaliação clínica integral por profissional habilitado.",
+        "referralNote": "GAD-2 ≥ 3 -> aplicar GAD-7; PHQ-2 ≥ 3 -> aplicar PHQ-9 e entrevista clínica.",
+        "methodologyFooter": "Patient Health Questionnaire-4 (PHQ-4) · Versão: PHQ-4 (4 itens · PT-BR Pfizer) | Fonte: Kroenke, Spitzer, Williams & Löwe (2009) | Direitos: Domínio público / gratuito pela Pfizer Inc."
+      }
+    },
+    {
+      "sessionId": "ses_carlos_phq_15",
+      "instrumentId": "inst:phq15:v1",
+      "instrumentCode": "PHQ-15",
+      "instrumentTitle": "Questionário de Saúde do Paciente — 15 Sintomas Somáticos (PHQ-15)",
+      "library": "professional",
+      "respondentName": "Carlos Algusto Silva",
+      "professionalContext": {
+        "professionalName": "Dra. Helena Vasconcelos (Exemplo)",
+        "registryId": "CRP 06/98421"
+      },
+      "createdAt": "2026-11-27T16:06:00.000Z",
+      "answers": {
+        "phq15-1": 0,
+        "phq15-2": 2,
+        "phq15-3": 1,
+        "phq15-5": 0,
+        "phq15-6": 0,
+        "phq15-7": 0,
+        "phq15-8": 0,
+        "phq15-9": 0,
+        "phq15-10": 0,
+        "phq15-11": 0,
+        "phq15-12": 1,
+        "phq15-13": 0,
+        "phq15-14": 1,
+        "phq15-15": 1
+      },
+      "overallScore": 6,
+      "overallLabel": "Baixa (5–9)",
+      "dimensions": [
+        {
+          "dimensionId": "phq15-total",
+          "name": "Intensidade de Sintomas Somáticos (PHQ-15)",
+          "shortName": "Escore PHQ-15",
+          "rawScore": 6,
+          "score": 6,
+          "minScore": 0,
+          "maxScore": 30,
+          "percentage": 20,
+          "bandLabel": "Baixa (5–9)",
+          "bandTone": "neutral"
+        }
+      ],
+      "report": {
+        "headlineResult": "PHQ-15: 6/30",
+        "primaryMetricLabel": "Classificação de Rastreamento",
+        "primaryMetricValue": "Baixa (5–9)",
+        "whatItMeans": "O PHQ-15 mensura a carga de sintomas físicos percebidos nas últimas 4 semanas. Sintomas somáticos altos pedem avaliação médica conjunta para descartar causas orgânicas. O resultado atual manteve-se abaixo dos limiares principais de risco desta escala.",
+        "mainCharacteristics": [
+          "Intensidade de Sintomas Somáticos (PHQ-15): 6/30 — Baixa (5–9)"
+        ],
+        "strengths": [
+          "Pontuação abaixo dos limiares de maior gravidade nesta janela temporal avaliada.",
+          "Permite estabelecer linha de base objetiva para futuras reavaliações."
+        ],
+        "attentionPoints": [
+          "Mesmo em pontuações baixas, queixas subjetivas relevantes relatadas em consulta devem sempre ser consideradas."
+        ],
+        "practicalAppearances": [
+          {
+            "domain": "Vida pessoal",
+            "text": "Menor interferência atual dos sintomas rastreados na rotina pessoal."
+          },
+          {
+            "domain": "Trabalho",
+            "text": "Impacto funcional reduzido associado ao construto rastreado no período."
+          }
+        ],
+        "howToDevelop": [
+          "Registrar escore no prontuário/histórico e reaplicar apenas se houver mudança clínica ou necessidade de seguimento.",
+          "Integrar os achados quantitativos com história clínica, exame do estado mental e contexto psicossocial."
+        ],
+        "finalSummary": "Resultado PHQ-15: 6/30 (Baixa (5–9)). Trata-se de um indicador padronizado de triagem profissional e não de diagnóstico definitivo.",
+        "sentinelAlerts": [],
+        "professionalDisclaimer": "AVISO PROFISSIONAL OBRIGATÓRIO: Este instrumento é uma medida padronizada de rastreamento e acompanhamento quantitativo. Seu resultado NÃO constitui diagnóstico clínico, nosológico ou psiquiátrico e deve ser interpretado exclusivamente dentro de avaliação clínica integral por profissional habilitado.",
+        "referralNote": "Escores ≥ 10 indicam carga somática média a alta e justificam investigação clínica integrada.",
+        "methodologyFooter": "Patient Health Questionnaire-15 (PHQ-15) · Versão: PHQ-15 (15 itens · PT-BR Pfizer) | Fonte: Kroenke, Spitzer & Williams (2002) | Direitos: Domínio público / gratuito pela Pfizer Inc."
+      }
+    },
+    {
+      "sessionId": "ses_carlos_gad_7",
+      "instrumentId": "inst:gad7:v1",
+      "instrumentCode": "GAD-7",
+      "instrumentTitle": "Escala de Transtorno de Ansiedade Generalizada — 7 Itens (GAD-7)",
+      "library": "professional",
+      "respondentName": "Carlos Algusto Silva",
+      "professionalContext": {
+        "professionalName": "Dra. Helena Vasconcelos (Exemplo)",
+        "registryId": "CRP 06/98421"
+      },
+      "createdAt": "2026-11-27T16:24:00.000Z",
+      "answers": {
+        "gad7-1": 2,
+        "gad7-2": 1,
+        "gad7-3": 2,
+        "gad7-4": 1,
+        "gad7-5": 1,
+        "gad7-6": 1,
+        "gad7-7": 0
+      },
+      "overallScore": 8,
+      "overallLabel": "Leve (5–9)",
+      "dimensions": [
+        {
+          "dimensionId": "gad7-total",
+          "name": "Rastreamento de Ansiedade Generalizada (GAD-7)",
+          "shortName": "Escore GAD-7",
+          "rawScore": 8,
+          "score": 8,
+          "minScore": 0,
+          "maxScore": 21,
+          "percentage": 38,
+          "bandLabel": "Leve (5–9)",
+          "bandTone": "neutral"
+        }
+      ],
+      "report": {
+        "headlineResult": "GAD-7: 8/21",
+        "primaryMetricLabel": "Classificação de Rastreamento",
+        "primaryMetricValue": "Leve (5–9)",
+        "whatItMeans": "O GAD-7 mensura a frequência de preocupação excessiva, tensão e irritabilidade ansiosa nas últimas duas semanas. O resultado atual manteve-se abaixo dos limiares principais de risco desta escala.",
+        "mainCharacteristics": [
+          "Rastreamento de Ansiedade Generalizada (GAD-7): 8/21 — Leve (5–9)"
+        ],
+        "strengths": [
+          "Pontuação abaixo dos limiares de maior gravidade nesta janela temporal avaliada.",
+          "Permite estabelecer linha de base objetiva para futuras reavaliações."
+        ],
+        "attentionPoints": [
+          "Mesmo em pontuações baixas, queixas subjetivas relevantes relatadas em consulta devem sempre ser consideradas."
+        ],
+        "practicalAppearances": [
+          {
+            "domain": "Vida pessoal",
+            "text": "Menor interferência atual dos sintomas rastreados na rotina pessoal."
+          },
+          {
+            "domain": "Trabalho",
+            "text": "Impacto funcional reduzido associado ao construto rastreado no período."
+          }
+        ],
+        "howToDevelop": [
+          "Registrar escore no prontuário/histórico e reaplicar apenas se houver mudança clínica ou necessidade de seguimento.",
+          "Integrar os achados quantitativos com história clínica, exame do estado mental e contexto psicossocial."
+        ],
+        "finalSummary": "Resultado GAD-7: 8/21 (Leve (5–9)). Trata-se de um indicador padronizado de triagem profissional e não de diagnóstico definitivo.",
+        "sentinelAlerts": [],
+        "professionalDisclaimer": "AVISO PROFISSIONAL OBRIGATÓRIO: Este instrumento é uma medida padronizada de rastreamento e acompanhamento quantitativo. Seu resultado NÃO constitui diagnóstico clínico, nosológico ou psiquiátrico e deve ser interpretado exclusivamente dentro de avaliação clínica integral por profissional habilitado.",
+        "referralNote": "Pontuações ≥ 10 indicam ansiedade clinicamente relevante e recomendam avaliação especializada.",
+        "methodologyFooter": "Generalized Anxiety Disorder 7-item Scale (GAD-7) · Versão: GAD-7 (7 itens · PT-BR oficial) | Fonte: Spitzer, Kroenke, Williams & Löwe (2006) | Direitos: Domínio público (sem permissão ou taxa requerida)."
+      }
+    },
+    {
+      "sessionId": "ses_carlos_dass_21",
+      "instrumentId": "inst:dass21:v1",
+      "instrumentCode": "DASS-21",
+      "instrumentTitle": "Escalas de Depressão, Ansiedade e Estresse — 21 Itens (DASS-21)",
+      "library": "professional",
+      "respondentName": "Carlos Algusto Silva",
+      "professionalContext": {
+        "professionalName": "Dra. Helena Vasconcelos (Exemplo)",
+        "registryId": "CRP 06/98421"
+      },
+      "createdAt": "2026-11-27T16:42:00.000Z",
+      "answers": {
+        "dass21-1": 2,
+        "dass21-2": 1,
+        "dass21-3": 1,
+        "dass21-4": 1,
+        "dass21-5": 1,
+        "dass21-6": 2,
+        "dass21-7": 1,
+        "dass21-8": 2,
+        "dass21-9": 1,
+        "dass21-10": 1,
+        "dass21-11": 1,
+        "dass21-12": 1,
+        "dass21-13": 1,
+        "dass21-14": 1,
+        "dass21-15": 0,
+        "dass21-16": 1,
+        "dass21-17": 0,
+        "dass21-18": 1,
+        "dass21-19": 0,
+        "dass21-20": 0,
+        "dass21-21": 0
+      },
+      "overallLabel": "Depressão: 10 (Leve) · Ansiedade: 8 (Leve) · Estresse: 20 (Moderado)",
+      "dimensions": [
+        {
+          "dimensionId": "depression",
+          "name": "Depressão (DASS-21 × 2)",
+          "shortName": "Depressão",
+          "rawScore": 5,
+          "score": 10,
+          "minScore": 0,
+          "maxScore": 42,
+          "percentage": 24,
+          "bandLabel": "Leve (10–13)",
+          "bandTone": "neutral"
+        },
+        {
+          "dimensionId": "anxiety",
+          "name": "Ansiedade (DASS-21 × 2)",
+          "shortName": "Ansiedade",
+          "rawScore": 4,
+          "score": 8,
+          "minScore": 0,
+          "maxScore": 42,
+          "percentage": 19,
+          "bandLabel": "Leve (8–9)",
+          "bandTone": "neutral"
+        },
+        {
+          "dimensionId": "stress",
+          "name": "Estresse (DASS-21 × 2)",
+          "shortName": "Estresse",
+          "rawScore": 10,
+          "score": 20,
+          "minScore": 0,
+          "maxScore": 42,
+          "percentage": 48,
+          "bandLabel": "Moderado (19–25)",
+          "bandTone": "caution"
+        }
+      ],
+      "report": {
+        "headlineResult": "Depressão 10 · Ansiedade 8 · Estresse 20",
+        "primaryMetricLabel": "Dimensões em Atenção",
+        "primaryMetricValue": "Estresse",
+        "whatItMeans": "A DASS-21 avalia três estados emocionais distintos na última semana: Depressão (perda de ânimo e prazer), Ansiedade (reações físicas de medo e tensão aguda) e Estresse (irritabilidade, pressa e dificuldade de relaxar). As pontuações já estão multiplicadas por 2 para seguir os critérios oficiais do manual.",
+        "mainCharacteristics": [
+          "Depressão: 10/42 — Leve (10–13).",
+          "Ansiedade: 8/42 — Leve (8–9).",
+          "Estresse: 20/42 — Moderado (19–25)."
+        ],
+        "strengths": [
+          "Permite distinguir se o desconforto predominante é de esgotamento/tensão (Estresse), ativação ansiosa ou rebaixamento de humor (Depressão).",
+          "A diferenciação por subescala orienta intervenções clínicas muito mais direcionadas."
+        ],
+        "attentionPoints": [
+          "Estresse (Moderado (19–25)): merece investigação clínica focada nos sintomas correspondentes da última semana."
+        ],
+        "practicalAppearances": [
+          {
+            "domain": "Vida pessoal",
+            "text": "Permite observar se há maior peso em tensão cotidiana (dificuldade para desligar), sintomas físicos de alarme ou falta de prazer nas rotinas."
+          },
+          {
+            "domain": "Trabalho",
+            "text": "Auxilia na diferenciação entre sobrecarga crônica de demandas (Estresse) e sintomas afetivos que pedem suporte clínico."
+          }
+        ],
+        "howToDevelop": [
+          "Utilizar os escores por subescala como linha de base para reavaliação periódica ao longo do acompanhamento.",
+          "Realizar entrevista clínica estruturada focada nas dimensões mais elevadas e avaliar suporte terapêutico ou médico."
+        ],
+        "finalSummary": "Perfil DASS-21: Depressão 10 (Leve (10–13)), Ansiedade 8 (Leve (8–9)) e Estresse 20 (Moderado (19–25)). Recomenda-se aprofundamento clínico nas dimensões acima da faixa leve.",
+        "sentinelAlerts": [],
+        "professionalDisclaimer": "AVISO PROFISSIONAL OBRIGATÓRIO: Este instrumento é uma medida padronizada de rastreamento e acompanhamento quantitativo. Seu resultado NÃO constitui diagnóstico clínico, nosológico ou psiquiátrico e deve ser interpretado exclusivamente dentro de avaliação clínica integral por profissional habilitado.",
+        "referralNote": "Faixas moderadas a extremamente severas recomendam avaliação psicológica ou psiquiátrica aprofundada.",
+        "methodologyFooter": "Depression Anxiety Stress Scales — Short Form (DASS-21) · Versão: DASS-21 (21 itens · PT-BR Vignola & Tucci) | Fonte: S. H. Lovibond & P. F. Lovibond (1995) | Direitos: Domínio público segundo a Psychology Foundation / UNSW (sem modificações nos itens)."
+      }
+    },
+    {
+      "sessionId": "ses_carlos_ces_d",
+      "instrumentId": "inst:cesd:v1",
+      "instrumentCode": "CES-D",
+      "instrumentTitle": "Escala de Depressão do Centro de Estudos Epidemiológicos (CES-D)",
+      "library": "professional",
+      "respondentName": "Carlos Algusto Silva",
+      "professionalContext": {
+        "professionalName": "Dra. Helena Vasconcelos (Exemplo)",
+        "registryId": "CRP 06/98421"
+      },
+      "createdAt": "2026-11-27T17:00:00.000Z",
+      "answers": {
+        "cesd-1": 1,
+        "cesd-2": 1,
+        "cesd-3": 1,
+        "cesd-4": 3,
+        "cesd-5": 1,
+        "cesd-6": 1,
+        "cesd-7": 1,
+        "cesd-8": 3,
+        "cesd-9": 1,
+        "cesd-10": 1,
+        "cesd-11": 0,
+        "cesd-12": 3,
+        "cesd-13": 0,
+        "cesd-14": 0,
+        "cesd-15": 0,
+        "cesd-16": 3,
+        "cesd-17": 0,
+        "cesd-18": 0,
+        "cesd-19": 0,
+        "cesd-20": 0
+      },
+      "overallScore": 8,
+      "overallLabel": "Abaixo do ponto de corte (0–15)",
+      "dimensions": [
+        {
+          "dimensionId": "cesd-total",
+          "name": "Sintomatologia Depressiva (CES-D)",
+          "shortName": "Escore CES-D",
+          "rawScore": 8,
+          "score": 8,
+          "minScore": 0,
+          "maxScore": 60,
+          "percentage": 13,
+          "bandLabel": "Abaixo do ponto de corte (0–15)",
+          "bandTone": "positive"
+        }
+      ],
+      "report": {
+        "headlineResult": "CES-D: 8/60",
+        "primaryMetricLabel": "Classificação de Rastreamento",
+        "primaryMetricValue": "Abaixo do ponto de corte (0–15)",
+        "whatItMeans": "A CES-D avalia sintomatologia depressiva na semana recente (0–60), considerando 16 ou mais pontos como sinalizador clássico de sintomas elevados. O resultado atual manteve-se abaixo dos limiares principais de risco desta escala.",
+        "mainCharacteristics": [
+          "Sintomatologia Depressiva (CES-D): 8/60 — Abaixo do ponto de corte (0–15)"
+        ],
+        "strengths": [
+          "Pontuação abaixo dos limiares de maior gravidade nesta janela temporal avaliada.",
+          "Permite estabelecer linha de base objetiva para futuras reavaliações."
+        ],
+        "attentionPoints": [
+          "Mesmo em pontuações baixas, queixas subjetivas relevantes relatadas em consulta devem sempre ser consideradas."
+        ],
+        "practicalAppearances": [
+          {
+            "domain": "Vida pessoal",
+            "text": "Menor interferência atual dos sintomas rastreados na rotina pessoal."
+          },
+          {
+            "domain": "Trabalho",
+            "text": "Impacto funcional reduzido associado ao construto rastreado no período."
+          }
+        ],
+        "howToDevelop": [
+          "Registrar escore no prontuário/histórico e reaplicar apenas se houver mudança clínica ou necessidade de seguimento.",
+          "Integrar os achados quantitativos com história clínica, exame do estado mental e contexto psicossocial."
+        ],
+        "finalSummary": "Resultado CES-D: 8/60 (Abaixo do ponto de corte (0–15)). Trata-se de um indicador padronizado de triagem profissional e não de diagnóstico definitivo.",
+        "sentinelAlerts": [],
+        "professionalDisclaimer": "AVISO PROFISSIONAL OBRIGATÓRIO: Este instrumento é uma medida padronizada de rastreamento e acompanhamento quantitativo. Seu resultado NÃO constitui diagnóstico clínico, nosológico ou psiquiátrico e deve ser interpretado exclusivamente dentro de avaliação clínica integral por profissional habilitado.",
+        "referralNote": "Escores ≥ 16 justificam avaliação clínica complementar para investigação de humor.",
+        "methodologyFooter": "Center for Epidemiologic Studies Depression Scale (CES-D) · Versão: CES-D 20 itens | Fonte: Lenore S. Radloff (1977) | Direitos: Domínio público (NIMH / governo federal dos EUA)."
+      }
+    },
+    {
+      "sessionId": "ses_carlos_k10",
+      "instrumentId": "inst:k10:v1",
+      "instrumentCode": "K10",
+      "instrumentTitle": "Escala de Sofrimento Psicológico de Kessler — 10 Itens (K10)",
+      "library": "professional",
+      "respondentName": "Carlos Algusto Silva",
+      "professionalContext": {
+        "professionalName": "Dra. Helena Vasconcelos (Exemplo)",
+        "registryId": "CRP 06/98421"
+      },
+      "createdAt": "2026-11-27T17:18:00.000Z",
+      "answers": {
+        "k10-1": 3,
+        "k10-2": 2,
+        "k10-3": 2,
+        "k10-4": 2,
+        "k10-5": 3,
+        "k10-6": 2,
+        "k10-7": 2,
+        "k10-8": 2,
+        "k10-9": 1,
+        "k10-10": 2
+      },
+      "overallScore": 21,
+      "overallLabel": "Sofrimento psicológico leve (20–24)",
+      "dimensions": [
+        {
+          "dimensionId": "k10-total",
+          "name": "Sofrimento Psicológico Inespecífico (K10)",
+          "shortName": "Escore K10",
+          "rawScore": 21,
+          "score": 21,
+          "minScore": 10,
+          "maxScore": 50,
+          "percentage": 28,
+          "bandLabel": "Sofrimento psicológico leve (20–24)",
+          "bandTone": "neutral"
+        }
+      ],
+      "report": {
+        "headlineResult": "K10: 21/50",
+        "primaryMetricLabel": "Classificação de Rastreamento",
+        "primaryMetricValue": "Sofrimento psicológico leve (20–24)",
+        "whatItMeans": "A K10 mede sofrimento psicológico inespecífico nos últimos 30 dias (10–50), funcionando como indicador global de sobrecarga emocional. O resultado atual manteve-se abaixo dos limiares principais de risco desta escala.",
+        "mainCharacteristics": [
+          "Sofrimento Psicológico Inespecífico (K10): 21/50 — Sofrimento psicológico leve (20–24)"
+        ],
+        "strengths": [
+          "Pontuação abaixo dos limiares de maior gravidade nesta janela temporal avaliada.",
+          "Permite estabelecer linha de base objetiva para futuras reavaliações."
+        ],
+        "attentionPoints": [
+          "Mesmo em pontuações baixas, queixas subjetivas relevantes relatadas em consulta devem sempre ser consideradas."
+        ],
+        "practicalAppearances": [
+          {
+            "domain": "Vida pessoal",
+            "text": "Menor interferência atual dos sintomas rastreados na rotina pessoal."
+          },
+          {
+            "domain": "Trabalho",
+            "text": "Impacto funcional reduzido associado ao construto rastreado no período."
+          }
+        ],
+        "howToDevelop": [
+          "Registrar escore no prontuário/histórico e reaplicar apenas se houver mudança clínica ou necessidade de seguimento.",
+          "Integrar os achados quantitativos com história clínica, exame do estado mental e contexto psicossocial."
+        ],
+        "finalSummary": "Resultado K10: 21/50 (Sofrimento psicológico leve (20–24)). Trata-se de um indicador padronizado de triagem profissional e não de diagnóstico definitivo.",
+        "sentinelAlerts": [],
+        "professionalDisclaimer": "AVISO PROFISSIONAL OBRIGATÓRIO: Este instrumento é uma medida padronizada de rastreamento e acompanhamento quantitativo. Seu resultado NÃO constitui diagnóstico clínico, nosológico ou psiquiátrico e deve ser interpretado exclusivamente dentro de avaliação clínica integral por profissional habilitado.",
+        "referralNote": "Escores ≥ 25 sugerem sofrimento moderado a grave, recomendando avaliação especializada.",
+        "methodologyFooter": "Kessler Psychological Distress Scale — 10-Item Version (K10) · Versão: K10 Autoaplicável (10 itens · 1–5) | Fonte: Ronald C. Kessler et al. (2002) | Direitos: Domínio público / uso livre com citação e aviso de autoria (© OMS/Kessler)."
+      }
+    },
+    {
+      "sessionId": "ses_carlos_k6",
+      "instrumentId": "inst:k6:v1",
+      "instrumentCode": "K6",
+      "instrumentTitle": "Escala de Sofrimento Psicológico de Kessler — 6 Itens (K6)",
+      "library": "professional",
+      "respondentName": "Carlos Algusto Silva",
+      "professionalContext": {
+        "professionalName": "Dra. Helena Vasconcelos (Exemplo)",
+        "registryId": "CRP 06/98421"
+      },
+      "createdAt": "2026-11-27T17:36:00.000Z",
+      "answers": {
+        "k6-1": 2,
+        "k6-2": 1,
+        "k6-3": 1,
+        "k6-4": 1,
+        "k6-5": 1,
+        "k6-6": 1
+      },
+      "overallScore": 7,
+      "overallLabel": "Sofrimento moderado (5–12)",
+      "dimensions": [
+        {
+          "dimensionId": "k6-total",
+          "name": "Sofrimento Psicológico Breve (K6)",
+          "shortName": "Escore K6",
+          "rawScore": 7,
+          "score": 7,
+          "minScore": 0,
+          "maxScore": 24,
+          "percentage": 29,
+          "bandLabel": "Sofrimento moderado (5–12)",
+          "bandTone": "caution"
+        }
+      ],
+      "report": {
+        "headlineResult": "K6: 7/24",
+        "primaryMetricLabel": "Classificação de Rastreamento",
+        "primaryMetricValue": "Sofrimento moderado (5–12)",
+        "whatItMeans": "A K6 avalia sofrimento psicológico nos últimos 30 dias em 6 itens (0–24), onde escores ≥ 13 indicam provável sofrimento psicológico grave. O resultado atual ficou em faixa de atenção ou elevação clínica, justificando aprofundamento profissional.",
+        "mainCharacteristics": [
+          "Sofrimento Psicológico Breve (K6): 7/24 — Sofrimento moderado (5–12)"
+        ],
+        "strengths": [
+          "A detecção estruturada por escala validada permite direcionar acolhimento e investigação antes do agravamento do quadro."
+        ],
+        "attentionPoints": [
+          "Resultado na faixa \"Sofrimento moderado (5–12)\" demanda entrevista clínica para investigar duração, impacto funcional e diagnósticos diferenciais."
+        ],
+        "practicalAppearances": [
+          {
+            "domain": "Vida pessoal",
+            "text": "Sintomas na faixa observada costumam repercutir em sono, energia diária, concentração ou regulação emocional."
+          },
+          {
+            "domain": "Trabalho",
+            "text": "Pode haver impacto perceptível em ritmo de entregas, atenção sustentada ou tolerância à pressão cotidiana."
+          }
+        ],
+        "howToDevelop": [
+          "Pontuação ≥ 13 requer avaliação clínica estruturada prioritária; 5–12 sugere monitoramento.",
+          "Integrar os achados quantitativos com história clínica, exame do estado mental e contexto psicossocial."
+        ],
+        "finalSummary": "Resultado K6: 7/24 (Sofrimento moderado (5–12)). Trata-se de um indicador padronizado de triagem profissional e não de diagnóstico definitivo.",
+        "sentinelAlerts": [],
+        "professionalDisclaimer": "AVISO PROFISSIONAL OBRIGATÓRIO: Este instrumento é uma medida padronizada de rastreamento e acompanhamento quantitativo. Seu resultado NÃO constitui diagnóstico clínico, nosológico ou psiquiátrico e deve ser interpretado exclusivamente dentro de avaliação clínica integral por profissional habilitado.",
+        "referralNote": "Pontuação ≥ 13 requer avaliação clínica estruturada prioritária; 5–12 sugere monitoramento.",
+        "methodologyFooter": "Kessler Psychological Distress Scale — 6-Item Version (K6) · Versão: K6 (codificação 0–4) | Fonte: Ronald C. Kessler et al. (2002) | Direitos: Domínio público / uso livre com citação."
+      }
+    },
+    {
+      "sessionId": "ses_carlos_gds_15",
+      "instrumentId": "inst:gds15:v1",
+      "instrumentCode": "GDS-15",
+      "instrumentTitle": "Escala de Depressão Geriátrica — Forma Curta (GDS-15)",
+      "library": "professional",
+      "respondentName": "Carlos Algusto Silva",
+      "professionalContext": {
+        "professionalName": "Dra. Helena Vasconcelos (Exemplo)",
+        "registryId": "CRP 06/98421"
+      },
+      "createdAt": "2026-11-27T17:54:00.000Z",
+      "answers": {
+        "gds15-1": 1,
+        "gds15-2": 1,
+        "gds15-3": 0,
+        "gds15-4": 0,
+        "gds15-5": 0,
+        "gds15-6": 0,
+        "gds15-7": 1,
+        "gds15-8": 0,
+        "gds15-9": 0,
+        "gds15-10": 0,
+        "gds15-11": 1,
+        "gds15-12": 0,
+        "gds15-13": 1,
+        "gds15-14": 0,
+        "gds15-15": 0
+      },
+      "overallScore": 2,
+      "overallLabel": "Normal / Abaixo do corte (0–5)",
+      "dimensions": [
+        {
+          "dimensionId": "gds15-total",
+          "name": "Rastreamento Geriátrico (GDS-15)",
+          "shortName": "Escore GDS-15",
+          "rawScore": 2,
+          "score": 2,
+          "minScore": 0,
+          "maxScore": 15,
+          "percentage": 13,
+          "bandLabel": "Normal / Abaixo do corte (0–5)",
+          "bandTone": "positive"
+        }
+      ],
+      "report": {
+        "headlineResult": "GDS-15: 2/15",
+        "primaryMetricLabel": "Classificação de Rastreamento",
+        "primaryMetricValue": "Normal / Abaixo do corte (0–5)",
+        "whatItMeans": "A GDS-15 rastreia sintomas depressivos na população idosa evitando viés de queixas físicas do envelhecimento. Escores acima de 5 justificam entrevista clínica. O resultado atual manteve-se abaixo dos limiares principais de risco desta escala.",
+        "mainCharacteristics": [
+          "Rastreamento Geriátrico (GDS-15): 2/15 — Normal / Abaixo do corte (0–5)"
+        ],
+        "strengths": [
+          "Pontuação abaixo dos limiares de maior gravidade nesta janela temporal avaliada.",
+          "Permite estabelecer linha de base objetiva para futuras reavaliações."
+        ],
+        "attentionPoints": [
+          "Mesmo em pontuações baixas, queixas subjetivas relevantes relatadas em consulta devem sempre ser consideradas."
+        ],
+        "practicalAppearances": [
+          {
+            "domain": "Vida pessoal",
+            "text": "Menor interferência atual dos sintomas rastreados na rotina pessoal."
+          },
+          {
+            "domain": "Trabalho",
+            "text": "Impacto funcional reduzido associado ao construto rastreado no período."
+          }
+        ],
+        "howToDevelop": [
+          "Registrar escore no prontuário/histórico e reaplicar apenas se houver mudança clínica ou necessidade de seguimento.",
+          "Integrar os achados quantitativos com história clínica, exame do estado mental e contexto psicossocial."
+        ],
+        "finalSummary": "Resultado GDS-15: 2/15 (Normal / Abaixo do corte (0–5)). Trata-se de um indicador padronizado de triagem profissional e não de diagnóstico definitivo.",
+        "sentinelAlerts": [],
+        "professionalDisclaimer": "AVISO PROFISSIONAL OBRIGATÓRIO: Este instrumento é uma medida padronizada de rastreamento e acompanhamento quantitativo. Seu resultado NÃO constitui diagnóstico clínico, nosológico ou psiquiátrico e deve ser interpretado exclusivamente dentro de avaliação clínica integral por profissional habilitado.",
+        "referralNote": "Escores ≥ 6 justificam avaliação geriátrica/psiquiátrica ou psicológica detalhada.",
+        "methodologyFooter": "Geriatric Depression Scale — Short Form (GDS-15) · Versão: GDS-15 (PT-BR Almeida & Almeida, 1999) | Fonte: J. I. Sheikh & J. A. Yesavage (1986) | Direitos: Domínio público (Yesavage / Stanford / apoio federal EUA)."
+      }
+    },
+    {
+      "sessionId": "ses_carlos_pc_ptsd_5",
+      "instrumentId": "inst:pc_ptsd_5:v1",
+      "instrumentCode": "PC-PTSD-5",
+      "instrumentTitle": "Rastreamento de Estresse Pós-Traumático na Atenção Primária (PC-PTSD-5)",
+      "library": "professional",
+      "respondentName": "Carlos Algusto Silva",
+      "professionalContext": {
+        "professionalName": "Dra. Helena Vasconcelos (Exemplo)",
+        "registryId": "CRP 06/98421"
+      },
+      "createdAt": "2026-11-27T18:12:00.000Z",
+      "answers": {
+        "pc-ptsd-5-trauma": 1,
+        "pc-ptsd-5-1": 0,
+        "pc-ptsd-5-2": 0,
+        "pc-ptsd-5-3": 1,
+        "pc-ptsd-5-4": 0,
+        "pc-ptsd-5-5": 0
+      },
+      "overallScore": 1,
+      "overallLabel": "1/5 itens positivos (abaixo dos cortes 3–4)",
+      "dimensions": [
+        {
+          "dimensionId": "pc-ptsd-5-total",
+          "name": "Itens Positivos (PC-PTSD-5)",
+          "shortName": "Triagem PC-PTSD-5",
+          "rawScore": 1,
+          "score": 1,
+          "minScore": 0,
+          "maxScore": 5,
+          "percentage": 20,
+          "bandLabel": "1/5 itens positivos (abaixo dos cortes 3–4)",
+          "bandTone": "positive"
+        }
+      ],
+      "report": {
+        "headlineResult": "PC-PTSD-5: 1/5",
+        "primaryMetricLabel": "Classificação de Rastreamento",
+        "primaryMetricValue": "1/5 itens positivos (abaixo dos cortes 3–4)",
+        "whatItMeans": "O PC-PTSD-5 verifica exposição prévia a eventos traumáticos e a presença de cinco reações pós-traumáticas no último mês. O resultado atual manteve-se abaixo dos limiares principais de risco desta escala.",
+        "mainCharacteristics": [
+          "Itens Positivos (PC-PTSD-5): 1/5 — 1/5 itens positivos (abaixo dos cortes 3–4)"
+        ],
+        "strengths": [
+          "Pontuação abaixo dos limiares de maior gravidade nesta janela temporal avaliada.",
+          "Permite estabelecer linha de base objetiva para futuras reavaliações."
+        ],
+        "attentionPoints": [
+          "Mesmo em pontuações baixas, queixas subjetivas relevantes relatadas em consulta devem sempre ser consideradas."
+        ],
+        "practicalAppearances": [
+          {
+            "domain": "Vida pessoal",
+            "text": "Menor interferência atual dos sintomas rastreados na rotina pessoal."
+          },
+          {
+            "domain": "Trabalho",
+            "text": "Impacto funcional reduzido associado ao construto rastreado no período."
+          }
+        ],
+        "howToDevelop": [
+          "Registrar escore no prontuário/histórico e reaplicar apenas se houver mudança clínica ou necessidade de seguimento.",
+          "Integrar os achados quantitativos com história clínica, exame do estado mental e contexto psicossocial."
+        ],
+        "finalSummary": "Resultado PC-PTSD-5: 1/5 (1/5 itens positivos (abaixo dos cortes 3–4)). Trata-se de um indicador padronizado de triagem profissional e não de diagnóstico definitivo.",
+        "sentinelAlerts": [],
+        "professionalDisclaimer": "AVISO PROFISSIONAL OBRIGATÓRIO: Este instrumento é uma medida padronizada de rastreamento e acompanhamento quantitativo. Seu resultado NÃO constitui diagnóstico clínico, nosológico ou psiquiátrico e deve ser interpretado exclusivamente dentro de avaliação clínica integral por profissional habilitado.",
+        "referralNote": "Triagem positiva (≥ 3 ou ≥ 4 conforme protocolo) recomenda aplicação do PCL-5 e entrevista clínica estruturada.",
+        "methodologyFooter": "Primary Care PTSD Screen for DSM-5 (PC-PTSD-5) · Versão: PC-PTSD-5 Padrão (1 filtro + 5 itens) | Fonte: Prins, Bovin, Kimerling, Kaloupek, Marx, Pless Kaiser & Schnurr (2015) | Direitos: Domínio público irrestrito (governo federal dos EUA / VA)."
+      }
+    },
+    {
+      "sessionId": "ses_carlos_pcl_5",
+      "instrumentId": "inst:pcl5:v1",
+      "instrumentCode": "PCL-5",
+      "instrumentTitle": "Lista de Verificação de TEPT para o DSM-5 (PCL-5)",
+      "library": "professional",
+      "respondentName": "Carlos Algusto Silva",
+      "professionalContext": {
+        "professionalName": "Dra. Helena Vasconcelos (Exemplo)",
+        "registryId": "CRP 06/98421"
+      },
+      "createdAt": "2026-11-27T18:30:00.000Z",
+      "answers": {
+        "pcl5-1": 2,
+        "pcl5-2": 0,
+        "pcl5-3": 1,
+        "pcl5-4": 0,
+        "pcl5-5": 1,
+        "pcl5-6": 2,
+        "pcl5-7": 1,
+        "pcl5-8": 0,
+        "pcl5-9": 1,
+        "pcl5-10": 0,
+        "pcl5-11": 1,
+        "pcl5-12": 0,
+        "pcl5-13": 1,
+        "pcl5-14": 0,
+        "pcl5-15": 1,
+        "pcl5-16": 0,
+        "pcl5-17": 2,
+        "pcl5-18": 0,
+        "pcl5-19": 0,
+        "pcl5-20": 2
+      },
+      "overallScore": 15,
+      "overallLabel": "Escore 15/80 (abaixo da faixa provisória 31–33)",
+      "dimensions": [
+        {
+          "dimensionId": "cluster-b",
+          "name": "Critério B · Intrusão (Itens 1–5)",
+          "shortName": "B · Intrusão",
+          "rawScore": 4,
+          "score": 4,
+          "minScore": 0,
+          "maxScore": 20,
+          "percentage": 20,
+          "bandLabel": "1 item(ns) ≥ 2 (moderado ou mais)",
+          "bandTone": "caution",
+          "extra": {
+            "clusterPositiveCount": 1
+          }
+        },
+        {
+          "dimensionId": "cluster-c",
+          "name": "Critério C · Evitação (Itens 6–7)",
+          "shortName": "C · Evitação",
+          "rawScore": 3,
+          "score": 3,
+          "minScore": 0,
+          "maxScore": 8,
+          "percentage": 38,
+          "bandLabel": "1 item(ns) ≥ 2 (moderado ou mais)",
+          "bandTone": "caution",
+          "extra": {
+            "clusterPositiveCount": 1
+          }
+        },
+        {
+          "dimensionId": "cluster-d",
+          "name": "Critério D · Cognição e Humor (Itens 8–14)",
+          "shortName": "D · Cognição/Humor",
+          "rawScore": 3,
+          "score": 3,
+          "minScore": 0,
+          "maxScore": 28,
+          "percentage": 11,
+          "bandLabel": "0 item(ns) ≥ 2 (moderado ou mais)",
+          "bandTone": "neutral",
+          "extra": {
+            "clusterPositiveCount": 0
+          }
+        },
+        {
+          "dimensionId": "cluster-e",
+          "name": "Critério E · Hiperexcitabilidade (Itens 15–20)",
+          "shortName": "E · Alerta/Reatividade",
+          "rawScore": 5,
+          "score": 5,
+          "minScore": 0,
+          "maxScore": 24,
+          "percentage": 21,
+          "bandLabel": "2 item(ns) ≥ 2 (moderado ou mais)",
+          "bandTone": "caution",
+          "extra": {
+            "clusterPositiveCount": 2
+          }
+        }
+      ],
+      "report": {
+        "headlineResult": "Escore Total 15/80",
+        "primaryMetricLabel": "Referência Provisória VA",
+        "primaryMetricValue": "Abaixo de 31",
+        "whatItMeans": "O PCL-5 mede a intensidade de sintomas ligados a uma experiência muito estressante ou traumática no último mês, organizados nos 4 agrupamentos do DSM-5: B (lembranças intrusivas), C (evitação), D (mudanças negativas em pensamentos e humor) e E (estado de alerta e reatividade). Conforme o National Center for PTSD (VA), a faixa entre 31 e 33 pontos é uma referência provisória de pesquisa inicial, devendo o clínico ponderar o contexto.",
+        "mainCharacteristics": [
+          "Critério B · Intrusão (Itens 1–5): 4/20 — 1 item(ns) ≥ 2 (moderado ou mais)",
+          "Critério C · Evitação (Itens 6–7): 3/8 — 1 item(ns) ≥ 2 (moderado ou mais)",
+          "Critério D · Cognição e Humor (Itens 8–14): 3/28 — 0 item(ns) ≥ 2 (moderado ou mais)",
+          "Critério E · Hiperexcitabilidade (Itens 15–20): 5/24 — 2 item(ns) ≥ 2 (moderado ou mais)"
+        ],
+        "strengths": [
+          "Mapeia com precisão quais dos 4 agrupamentos sintomáticos (Intrusão, Evitação, Cognição/Humor ou Hiperexcitabilidade) concentram maior sofrimento atual."
+        ],
+        "attentionPoints": [
+          "Embora o total (15/80) esteja abaixo de 31, observe individualmente clusters com múltiplos itens ≥ 2 para não subestimar sofrimento focal."
+        ],
+        "practicalAppearances": [
+          {
+            "domain": "Forma de lidar com desafios",
+            "text": "Sintomas nos clusters C e E costumam aparecer no cotidiano como evitação de lugares/conversas, hipervigilância e alteração do sono."
+          },
+          {
+            "domain": "Relacionamentos",
+            "text": "Alterações do cluster D podem gerar afastamento afetivo, culpa excessiva ou dificuldade de sentir emoções positivas."
+          }
+        ],
+        "howToDevelop": [
+          "Correlacionar os escores dos clusters B–E com a história clínica do evento índice e entrevista diagnóstica (ex.: CAPS-5).",
+          "Acompanhar a evolução longitudinal do escore total para verificar resposta a psicoterapias focadas em trauma."
+        ],
+        "finalSummary": "PCL-5 total de 15/80 (Escore 15/80 (abaixo da faixa provisória 31–33)). O resultado orienta investigação clínica estruturada por clusters, sem substituir avaliação diagnóstica presencial.",
+        "sentinelAlerts": [],
+        "professionalDisclaimer": "AVISO PROFISSIONAL OBRIGATÓRIO: Este instrumento é uma medida padronizada de rastreamento e acompanhamento quantitativo. Seu resultado NÃO constitui diagnóstico clínico, nosológico ou psiquiátrico e deve ser interpretado exclusivamente dentro de avaliação clínica integral por profissional habilitado.",
+        "referralNote": "Escore ≥ 31 ou preenchimento dos 4 critérios de cluster recomenda entrevista clínica especializada em trauma (ex.: CAPS-5).",
+        "methodologyFooter": "PTSD Checklist for DSM-5 (PCL-5 — Standard) · Versão: PCL-5 Padrão — último mês (20 itens) | Fonte: Weathers, Litz, Keane, Palmieri, Marx & Schnurr (2013) | Direitos: Domínio público irrestrito (VA National Center for PTSD)."
+      }
+    },
+    {
+      "sessionId": "ses_carlos_asrs_6",
+      "instrumentId": "inst:asrs6:v1",
+      "instrumentCode": "ASRS-6",
+      "instrumentTitle": "Escala de Autorrelato de TDAH em Adultos — Triagem de 6 Itens (ASRS v1.1)",
+      "library": "professional",
+      "respondentName": "Carlos Algusto Silva",
+      "professionalContext": {
+        "professionalName": "Dra. Helena Vasconcelos (Exemplo)",
+        "registryId": "CRP 06/98421"
+      },
+      "createdAt": "2026-11-27T18:48:00.000Z",
+      "answers": {
+        "asrs6-1": 2,
+        "asrs6-2": 2,
+        "asrs6-3": 1,
+        "asrs6-4": 2,
+        "asrs6-5": 3,
+        "asrs6-6": 2
+      },
+      "overallScore": 3,
+      "overallLabel": "Abaixo do limiar de triagem (0–3 itens)",
+      "dimensions": [
+        {
+          "dimensionId": "asrs6-total",
+          "name": "Itens na Faixa Sombreada (ASRS-6 Parte A)",
+          "shortName": "Itens Positivos",
+          "rawScore": 3,
+          "score": 3,
+          "minScore": 0,
+          "maxScore": 6,
+          "percentage": 50,
+          "bandLabel": "Abaixo do limiar de triagem (0–3 itens)",
+          "bandTone": "positive"
+        }
+      ],
+      "report": {
+        "headlineResult": "ASRS-6: 3/6",
+        "primaryMetricLabel": "Classificação de Rastreamento",
+        "primaryMetricValue": "Abaixo do limiar de triagem (0–3 itens)",
+        "whatItMeans": "A ASRS-6 (Parte A) identifica quantos dos seis sintomas nucleares de desatenção e hiperatividade atingiram frequência relevante nos últimos 6 meses. O resultado atual manteve-se abaixo dos limiares principais de risco desta escala.",
+        "mainCharacteristics": [
+          "Itens na Faixa Sombreada (ASRS-6 Parte A): 3/6 — Abaixo do limiar de triagem (0–3 itens)"
+        ],
+        "strengths": [
+          "Pontuação abaixo dos limiares de maior gravidade nesta janela temporal avaliada.",
+          "Permite estabelecer linha de base objetiva para futuras reavaliações."
+        ],
+        "attentionPoints": [
+          "Mesmo em pontuações baixas, queixas subjetivas relevantes relatadas em consulta devem sempre ser consideradas."
+        ],
+        "practicalAppearances": [
+          {
+            "domain": "Vida pessoal",
+            "text": "Menor interferência atual dos sintomas rastreados na rotina pessoal."
+          },
+          {
+            "domain": "Trabalho",
+            "text": "Impacto funcional reduzido associado ao construto rastreado no período."
+          }
+        ],
+        "howToDevelop": [
+          "Registrar escore no prontuário/histórico e reaplicar apenas se houver mudança clínica ou necessidade de seguimento.",
+          "Integrar os achados quantitativos com história clínica, exame do estado mental e contexto psicossocial."
+        ],
+        "finalSummary": "Resultado ASRS-6: 3/6 (Abaixo do limiar de triagem (0–3 itens)). Trata-se de um indicador padronizado de triagem profissional e não de diagnóstico definitivo.",
+        "sentinelAlerts": [],
+        "professionalDisclaimer": "AVISO PROFISSIONAL OBRIGATÓRIO: Este instrumento é uma medida padronizada de rastreamento e acompanhamento quantitativo. Seu resultado NÃO constitui diagnóstico clínico, nosológico ou psiquiátrico e deve ser interpretado exclusivamente dentro de avaliação clínica integral por profissional habilitado.",
+        "referralNote": "≥ 4 itens positivos justificam entrevista clínica especializada (ex.: DIVA-5) e avaliação neuropsicológica conforme indicação.",
+        "methodologyFooter": "Adult ADHD Self-Report Scale Version 1.1 (ASRS-v1.1) 6-Item Screener · Versão: ASRS v1.1 Parte A (6 itens · PT-BR Mattos et al.) | Fonte: Kessler, Adler, Ames, Demler, Faraone, Hiripi et al. (OMS / NYU / Harvard, 2005) | Direitos: Gratuito para uso clínico e comercial com atribuição verbatim obrigatória e proibição de modificar a estrutura dos itens. | Crédito obrigatório: The 6-question Adult Self-Report Scale-Version1.1 (ASRS-V1.1) Screener is a subset of the 18-question Adult ADHD Self-Report Scale-Version1.1 (Adult ASRSV1.1) Symptom Checklist. © New York University and the President and Fellows of Harvard College."
+      }
+    },
+    {
+      "sessionId": "ses_carlos_audit",
+      "instrumentId": "inst:audit:v1",
+      "instrumentCode": "AUDIT",
+      "instrumentTitle": "Teste de Identificação de Transtornos por Uso de Álcool (AUDIT)",
+      "library": "professional",
+      "respondentName": "Carlos Algusto Silva",
+      "professionalContext": {
+        "professionalName": "Dra. Helena Vasconcelos (Exemplo)",
+        "registryId": "CRP 06/98421"
+      },
+      "createdAt": "2026-11-27T19:06:00.000Z",
+      "answers": {
+        "audit-1": 2,
+        "audit-2": 1,
+        "audit-3": 1,
+        "audit-4": 0,
+        "audit-5": 0,
+        "audit-6": 0,
+        "audit-7": 0,
+        "audit-8": 0,
+        "audit-9": 0,
+        "audit-10": 0
+      },
+      "overallScore": 4,
+      "overallLabel": "Zona I · Baixo risco (0–7)",
+      "dimensions": [
+        {
+          "dimensionId": "audit-total",
+          "name": "Zonas de Risco OMS (AUDIT)",
+          "shortName": "Escore AUDIT",
+          "rawScore": 4,
+          "score": 4,
+          "minScore": 0,
+          "maxScore": 40,
+          "percentage": 10,
+          "bandLabel": "Zona I · Baixo risco (0–7)",
+          "bandTone": "positive"
+        }
+      ],
+      "report": {
+        "headlineResult": "AUDIT: 4/40",
+        "primaryMetricLabel": "Classificação de Rastreamento",
+        "primaryMetricValue": "Zona I · Baixo risco (0–7)",
+        "whatItMeans": "O AUDIT da OMS classifica o padrão de consumo de álcool nos últimos 12 meses em quatro zonas progressivas de risco e orientação clínica. O resultado atual manteve-se abaixo dos limiares principais de risco desta escala.",
+        "mainCharacteristics": [
+          "Zonas de Risco OMS (AUDIT): 4/40 — Zona I · Baixo risco (0–7)"
+        ],
+        "strengths": [
+          "Pontuação abaixo dos limiares de maior gravidade nesta janela temporal avaliada.",
+          "Permite estabelecer linha de base objetiva para futuras reavaliações."
+        ],
+        "attentionPoints": [
+          "Mesmo em pontuações baixas, queixas subjetivas relevantes relatadas em consulta devem sempre ser consideradas."
+        ],
+        "practicalAppearances": [
+          {
+            "domain": "Vida pessoal",
+            "text": "Menor interferência atual dos sintomas rastreados na rotina pessoal."
+          },
+          {
+            "domain": "Trabalho",
+            "text": "Impacto funcional reduzido associado ao construto rastreado no período."
+          }
+        ],
+        "howToDevelop": [
+          "Registrar escore no prontuário/histórico e reaplicar apenas se houver mudança clínica ou necessidade de seguimento.",
+          "Integrar os achados quantitativos com história clínica, exame do estado mental e contexto psicossocial."
+        ],
+        "finalSummary": "Resultado AUDIT: 4/40 (Zona I · Baixo risco (0–7)). Trata-se de um indicador padronizado de triagem profissional e não de diagnóstico definitivo.",
+        "sentinelAlerts": [],
+        "professionalDisclaimer": "AVISO PROFISSIONAL OBRIGATÓRIO: Este instrumento é uma medida padronizada de rastreamento e acompanhamento quantitativo. Seu resultado NÃO constitui diagnóstico clínico, nosológico ou psiquiátrico e deve ser interpretado exclusivamente dentro de avaliação clínica integral por profissional habilitado.",
+        "referralNote": "Zona I: educação preventiva; Zona II: orientação breve; Zona III: aconselhamento breve e monitoramento; Zona IV: encaminhamento para avaliação diagnóstica especializada.",
+        "methodologyFooter": "The Alcohol Use Disorders Identification Test (AUDIT) · Versão: AUDIT Padrão OMS (10 itens) | Fonte: Babor, Higgins-Biddle, Saunders & Monteiro (OMS, 2001) | Direitos: Acesso aberto OMS (sem taxa ou permissão prévia; vedado uso da marca OMS para endosso comercial)."
+      }
+    }
+  ],
+  "professionalAccess": {
+    "unlocked": false,
+    "professionalName": "",
+    "registryType": "CRP",
+    "registryNumber": "",
+    "institution": "",
+    "acceptedTermsAt": null
+  },
+  "carlosSeeded": true
+}

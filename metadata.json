@@ -1,0 +1,6 @@
+{
+  "name": "COMET BÔNUS",
+  "description": "Biblioteca integrada de autoconhecimento psicográfico e instrumentos profissionais com relatórios visuais 16:9, motor psicométrico próprio e controle de acesso.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
